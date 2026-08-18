@@ -1,3 +1,5 @@
+
+
 # MiSPU [![License](http://img.shields.io/badge/license-GPL%20%28%3E=%202%29-brightgreen.svg?style=flat)](http://www.gnu.org/licenses/gpl-2.0.html) [![CRAN](http://www.r-pkg.org/badges/version/MiSPU)](http://cran.rstudio.com/package=MiSPU) [![Downloads](http://cranlogs.r-pkg.org/badges/MiSPU?color=brightgreen)](http://www.r-pkg.org/pkg/MiSPU)![downloads](http://cranlogs.r-pkg.org/badges/grand-total/MiSPU)
 Microbiome Based Sum of Powered Score (MiSPU) Tests. The packag is avaiable at CRAN now. 
 
@@ -17,7 +19,7 @@ devtools::install_github("ChongWu-Biostat/MiSPU")
 ```
 
 ## MiSPU
-MiSPU performs MiSPU and aMiSPU for microbiome data set. We use a real data example here to illustrate the performance of MiSPU and aMiSPU. Note that the number of permutation (n.perm) equals 10,000. In the paper, we set it equals 2,000,000 (Take around one or two hours to run depending on the performance of computers).
+MiSPU performs MiSPU and aMiSPU for microbiome data set. We use a real data example here to illustrate the performance of MiSPU and aMiSPU. Note that the number of permutation (n.perm) equals 1,000. In the paper, we set it equals 2,000,000 (Take around one or two hours to run depending on the performance of computers).
 ```r
 library(MiSPU)
 data(throat.otu.tab)
@@ -56,10 +58,4 @@ unifracs
 ```
 
 ## Manual
-If you like *MiSPU*, please give us a star. You can download the *MiSPU* package manual [here](https://cran.r-project.org/web/packages/MiSPU/MiSPU.pdf). 
-
-
-
-
-
-
+If you like *MiSPU*, please give us a star. You can download the *MiSPU* package manual [here](https://cran.r-project.org/web/packages/MiSPU/MiSPU.pdf).
